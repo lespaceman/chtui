@@ -43,6 +43,18 @@ go build -o chtui .
 
 See [chtui/README.md](chtui/README.md) for the keys, the AI voice features and the diagnostic mode.
 
+## Streaming your Mac's sound
+
+chtui sends one audio input into the room. To send what the Mac is playing (music, a browser tab, any app), route it through a loopback device such as BlackHole:
+
+1. Install it: `brew install blackhole-2ch`.
+2. In **Audio MIDI Setup**, create a **Multi-Output Device** with your speakers or headphones and **BlackHole 2ch** ticked, so you still hear what you play.
+3. In **System Settings › Sound › Output**, pick the Multi-Output Device.
+4. In chtui, press `d` and choose **BlackHole 2ch** as the input.
+5. Press `d`, then `tab`, and choose your speakers or headphones as chtui's output, not the Multi-Output Device. Otherwise the room is sent back into itself. `p` turns the room's sound off instead.
+
+The LEVEL meter in the Room tab moves when it is working. The [full guide](chtui/docs/system-audio.md) covers troubleshooting, switching between microphone and music, and quality settings.
+
 ## Privacy
 
 Logins are read from Clubdeck or kept in your user config directory, never in this folder. Network captures, recordings, exported profiles and diagnostic runs contain credentials or other people's personal details, so `.gitignore` keeps them out of the repository. Check before you commit anything those tools write.
