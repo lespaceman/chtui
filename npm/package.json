@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Clubhouse from the terminal: browse rooms, go on air from an audio input, with optional AI voice features. macOS only; needs Clubdeck installed.",
   "bin": { "chtui": "bin/chtui.js" },
-  "files": ["bin/chtui.js", "bin/chtui", "README.md"],
+  "files": ["bin/chtui.js", "bin/chtui", "README.md", "LICENSE"],
   "os": ["darwin"],
   "cpu": ["arm64", "x64"],
   "engines": { "node": ">=18" },
@@ -12,5 +12,5 @@
   "homepage": "https://github.com/lespaceman/chtui#readme",
   "bugs": { "url": "https://github.com/lespaceman/chtui/issues" },
   "keywords": ["clubhouse", "tui", "terminal", "audio", "macos"],
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

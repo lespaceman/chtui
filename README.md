@@ -46,3 +46,7 @@ See [chtui/README.md](chtui/README.md) for the keys, the AI voice features and t
 ## Privacy
 
 Logins are read from Clubdeck or kept in your user config directory, never in this folder. Network captures, recordings, exported profiles and diagnostic runs contain credentials or other people's personal details, so `.gitignore` keeps them out of the repository. Check before you commit anything those tools write.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
