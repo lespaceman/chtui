@@ -1,0 +1,41 @@
+{
+  "POST /create_channel": {
+    "summary": "Create channel (start a room)",
+    "description": "Starts a new live room and puts the caller on stage as speaker and moderator. The response is the full room object plus the credentials needed to connect to audio (`token`, Agora) and real-time events (`pubnub_token`). Clubdeck follows a successful call with `/join_channel`, `/get_channel_messages`, periodic `/active_ping` and finally `/leave_channel`. Valid privacy levels are the keys of `channel_capabilities` from `/get_create_channel_targets`; only `friend` was exercised live. Which fields the server requires is not known; Clubdeck always sends `topic`, `privacy_level`, `is_replay_enabled`, `is_chat_enabled` and `source`. See docs/create-channel.md.",
+    "request": {
+      "topic": { "description": "Room title." },
+      "privacy_level": { "description": "Who can join the room.", "enum": ["public", "social", "friend_of_friend", "friend", "closed", "club"] },
+      "is_replay_enabled": { "description": "Record the room for replay." },
+      "is_chat_enabled": { "description": "Turn on the in-room text chat." },
+      "source": { "description": "Where in the app the room was started. Clubdeck sends 14; other values are not known." },
+      "link": { "format": "uri", "description": "Optional. Pins a link in the room; it comes back in `links[]`." },
+      "social_club_id": { "description": "Optional. Start the room inside a house. Not observed live. Ids can exceed JavaScript's safe integer range.", "format": "int64" },
+      "social_club_event_id": { "description": "Optional. Start the room for a scheduled house event. Not observed live." }
+    },
+    "requestExample": { "topic": "Office hours", "privacy_level": "friend", "is_replay_enabled": false, "is_chat_enabled": true, "source": 14, "link": "https://example.com/" },
+    "response": {
+      "channel": { "description": "Short room code. This is the id every other room endpoint takes." },
+      "channel_id": { "description": "Numeric room id." },
+      "creator_user_profile_id": { "description": "User id of the creator." },
+      "url": { "description": "Shareable invite link to the room." },
+      "privacy_settings": { "description": "The privacy level (`type`) with display text." },
+      "token": { "description": "Agora audio token for this room and user. Secret." },
+      "rtm_token": { "description": "Agora messaging token. Empty in the observed call. Secret." },
+      "pubnub_token": { "description": "Token for the room's PubNub channels. Secret." },
+      "pubnub_origin": { "description": "PubNub host." },
+      "pubnub_heartbeat_value": { "description": "Presence heartbeat timeout, seconds." },
+      "pubnub_heartbeat_interval": { "description": "Presence heartbeat interval, seconds." },
+      "users": { "description": "Everyone in the room. Right after creation, only the creator, as speaker and moderator." },
+      "handraise_queue_setting": { "description": "0 = open stage, 2 = request to join." },
+      "chat_permission": { "description": "1 = open chat, 2 = followers of the host." },
+      "links": { "description": "Pinned links, including the one sent in the request." },
+      "user_capabilities": { "description": "What the caller is allowed to do in the room." },
+      "club": { "description": "Set when the room belongs to a club." },
+      "social_club": { "description": "Set when the room belongs to a house." }
+    }
+  },
+  "POST /get_create_channel_targets": {
+    "summary": "Get create channel targets",
+    "description": "Called before showing the start-a-room sheet. Returns the houses, clubs and events a room can be started in (`targets`, `clubs`, `events`), the default toggles, and `channel_capabilities`: one entry per valid `privacy_level` for `/create_channel` describing what that level allows. Clubdeck sends an empty JSON object as the body."
+  }
+}

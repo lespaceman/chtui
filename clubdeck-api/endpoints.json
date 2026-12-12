@@ -1,0 +1,6186 @@
+[
+  {
+    "path": "/accept_club_member_invite",
+    "fn": "acceptClubMemberInvite",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "sourceTopicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "acceptClubMemberInvite"
+    ]
+  },
+  {
+    "path": "/accept_dm_conversation_request",
+    "fn": "acceptDMConversationRequest",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "acceptDMConversationRequest"
+    ]
+  },
+  {
+    "path": "/accept_follow",
+    "fn": "acceptFollow",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "username",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "acceptFollow"
+    ]
+  },
+  {
+    "path": "/accept_wave",
+    "fn": "acceptWave",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "from_user_profile_id",
+        "type": "string",
+        "arg": "fromUserProfileId"
+      },
+      {
+        "name": "wave_id",
+        "type": "string",
+        "arg": "waveId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 19,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "acceptWave"
+    ]
+  },
+  {
+    "path": "/active_ping",
+    "fn": "activePing",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "activePing"
+    ]
+  },
+  {
+    "path": "/add_channel_link",
+    "fn": "addChannelLink",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "link",
+        "type": "string",
+        "arg": "link"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addChannelLink"
+    ]
+  },
+  {
+    "path": "/add_chat_member",
+    "fn": "addChatMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "arg": "chatId"
+      },
+      {
+        "name": "member_user_profile_id",
+        "type": "string",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addChatMember"
+    ]
+  },
+  {
+    "path": "/add_club_admin",
+    "fn": "addClubAdmin",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addClubAdmin"
+    ]
+  },
+  {
+    "path": "/add_club_leader",
+    "fn": "addClubLeader",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addClubLeader"
+    ]
+  },
+  {
+    "path": "/add_club_member",
+    "fn": "addClubMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      },
+      {
+        "name": "phone_number",
+        "type": "string",
+        "arg": "phoneNumber"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "arg": "reason"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addClubMember"
+    ]
+  },
+  {
+    "path": "/add_club_topic",
+    "fn": "addClubTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addClubTopic"
+    ]
+  },
+  {
+    "path": "/add_conversation_segment",
+    "fn": "addConversationSegment",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_batch_id",
+        "type": "string",
+        "arg": "segmentBatchId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      },
+      {
+        "name": "client_segment_id",
+        "type": "string",
+        "arg": "clientSegmentId"
+      },
+      {
+        "name": "duration",
+        "type": "string",
+        "arg": "duration"
+      },
+      {
+        "name": "audio_file",
+        "type": "string",
+        "format": "binary"
+      },
+      {
+        "name": "image_file",
+        "type": "string",
+        "format": "binary"
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "addConversationSegment"
+    ]
+  },
+  {
+    "path": "/add_conversation_segment_attachment",
+    "fn": "addConversationSegmentAttachment",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_id",
+        "type": "string",
+        "arg": "segmentId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      },
+      {
+        "name": "attached_url",
+        "type": "string",
+        "arg": "attachedUrl"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addConversationSegmentAttachment"
+    ]
+  },
+  {
+    "path": "/add_social_club_location",
+    "fn": "addSocialClubLocation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "place_id",
+        "type": "string",
+        "arg": "placeId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 73,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addSocialClubLocation"
+    ]
+  },
+  {
+    "path": "/add_social_club_member",
+    "fn": "addSocialClubMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_founding_member",
+        "type": "boolean",
+        "default": false,
+        "arg": "isFoundingMember"
+      },
+      {
+        "name": "event_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "eventId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addSocialClubMember"
+    ]
+  },
+  {
+    "path": "/add_social_club_pinned_chat",
+    "fn": "addSocialClubPinnedChat",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "pinned_message_id",
+        "type": "string",
+        "arg": "pinnedMessageId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addSocialClubPinnedChat"
+    ]
+  },
+  {
+    "path": "/add_social_club_topic",
+    "fn": "addSocialClubTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 49,
+        "arg": "source"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addSocialClubTopic"
+    ]
+  },
+  {
+    "path": "/add_user_topic",
+    "fn": "addUserTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      },
+      {
+        "name": "is_public",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "addUserTopic"
+    ]
+  },
+  {
+    "path": "/approve_club_nomination",
+    "fn": "approveClubNomination",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "invite_nomination_id",
+        "type": "string",
+        "arg": "inviteNominationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "approveClubNomination"
+    ]
+  },
+  {
+    "path": "/approve_social_club_waitlist_user",
+    "fn": "approveSocialClubWaitlistUser",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 61,
+        "arg": "source"
+      },
+      {
+        "name": "user_profile_id",
+        "type": "string",
+        "arg": "userProfileId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "approveSocialClubWaitlistUser"
+    ]
+  },
+  {
+    "path": "/archive_chat",
+    "fn": "archiveChat",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "arg": "chatId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "archiveChat"
+    ]
+  },
+  {
+    "path": "/audience_reply",
+    "fn": "audienceReply",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "raise_hands",
+        "type": "string"
+      },
+      {
+        "name": "unraise_hands",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "audienceReply"
+    ]
+  },
+  {
+    "path": "/autocomplete_location",
+    "fn": "autocompleteLocation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "query",
+        "type": "string",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "autocompleteLocation"
+    ]
+  },
+  {
+    "path": "/become_speaker",
+    "fn": "becomeSpeaker",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "client_leave_reason",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "becomeSpeaker"
+    ]
+  },
+  {
+    "path": "/block",
+    "fn": "block",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "default": -1
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "block"
+    ]
+  },
+  {
+    "path": "/block_from_channel",
+    "fn": "blockFromChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      },
+      {
+        "name": "channel",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "blockFromChannel"
+    ]
+  },
+  {
+    "path": "/can_create_club",
+    "fn": "canCreateClub",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "canCreateClub"
+    ]
+  },
+  {
+    "path": "/can_create_social_club",
+    "fn": "canCreateSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "canCreateSocialClub"
+    ]
+  },
+  {
+    "path": "/cancel_wave",
+    "fn": "cancelWave",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "to_user_profile_id",
+        "type": "string",
+        "arg": "toUserProfileId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 19,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "cancelWave"
+    ]
+  },
+  {
+    "path": "/cancel_waves",
+    "fn": "cancelWaves",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "cancelWaves"
+    ]
+  },
+  {
+    "path": "/change_handraise_settings",
+    "fn": "changeHandraiseSettings",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "object"
+      },
+      {
+        "name": "is_enabled",
+        "type": "boolean",
+        "arg": "is_enabled"
+      },
+      {
+        "name": "handraise_permission",
+        "type": "string",
+        "arg": "handraise_permission"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "changeHandraiseSettings"
+    ]
+  },
+  {
+    "path": "/channel_advance_game",
+    "fn": "channelAdvanceGame",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "client_leave_reason",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "channelAdvanceGame"
+    ]
+  },
+  {
+    "path": "/check_channel_link",
+    "fn": "checkChannelLink",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "link",
+        "type": "string",
+        "arg": "link"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "checkChannelLink"
+    ]
+  },
+  {
+    "path": "/check_for_update",
+    "fn": "checkForUpdate",
+    "method": "GET",
+    "query": [
+      {
+        "name": "is_testflight",
+        "type": "boolean"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "anonymousUserHeader": true,
+    "fns": [
+      "checkForUpdate"
+    ]
+  },
+  {
+    "path": "/check_waitlist_status",
+    "fn": "checkWaitlistStatus",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "anonymousUserHeader": true,
+    "fns": [
+      "checkWaitlistStatus"
+    ]
+  },
+  {
+    "path": "/complete_phone_number_auth",
+    "fn": "completeMobileAuth",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "verification_code",
+        "type": "string"
+      },
+      {
+        "name": "phone_number",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "completeMobileAuth"
+    ]
+  },
+  {
+    "path": "/create_channel",
+    "fn": "createChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "topic",
+        "type": "object"
+      },
+      {
+        "name": "privacy_level",
+        "type": "string",
+        "arg": "privacyLevel"
+      },
+      {
+        "name": "is_replay_enabled",
+        "type": "boolean",
+        "arg": "isReplayEnabled"
+      },
+      {
+        "name": "is_chat_enabled",
+        "type": "boolean",
+        "arg": "isChatEnabled"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 14,
+        "arg": "source"
+      },
+      {
+        "name": "link",
+        "type": "string",
+        "arg": "link"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "social_club_event_id",
+        "type": "integer",
+        "arg": "socialClubEventId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createChannel"
+    ]
+  },
+  {
+    "path": "/create_chat",
+    "fn": "createChat",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "string",
+        "arg": "source"
+      },
+      {
+        "name": "participant_ids",
+        "type": "array",
+        "arg": "participantIds"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createChat"
+    ]
+  },
+  {
+    "path": "/create_club",
+    "fn": "createClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "default": ""
+      },
+      {
+        "name": "is_community",
+        "type": "integer",
+        "default": 0
+      },
+      {
+        "name": "is_membership_open",
+        "type": "integer",
+        "default": 0
+      },
+      {
+        "name": "is_membership_private",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "createClub"
+    ]
+  },
+  {
+    "path": "/create_conversation",
+    "fn": "createConversation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 14
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "privacy_level",
+        "type": "string",
+        "arg": "privacyLevel"
+      },
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "userIds"
+      },
+      {
+        "name": "is_private",
+        "type": "boolean",
+        "arg": "isPrivate"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createConversation"
+    ]
+  },
+  {
+    "path": "/create_event",
+    "fn": "createEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "event_hashid",
+        "nullable": true,
+        "type": "string",
+        "arg": "eventHashId"
+      },
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "memberOnly"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "startDate"
+      },
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "userIds"
+      },
+      {
+        "name": "is_replay_enabled",
+        "type": "integer",
+        "enum": [
+          0,
+          1
+        ],
+        "arg": "isReplayEnabled"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createEvent"
+    ]
+  },
+  {
+    "path": "/create_permalink",
+    "fn": "createPermalink",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "createPermalink"
+    ]
+  },
+  {
+    "path": "/create_social_club",
+    "fn": "createSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "userIds"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createSocialClub"
+    ]
+  },
+  {
+    "path": "/create_social_club_event",
+    "fn": "createSocialClubEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "is_replay_enabled",
+        "type": "boolean",
+        "arg": "isReplayEnabled"
+      },
+      {
+        "name": "timezone_identifier",
+        "type": "string",
+        "arg": "timezone"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "arg": "isMemberOnly"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "arg": "title"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "recurrence_type",
+        "type": "string",
+        "arg": "recurrenceType"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "timeStartEpoch"
+      },
+      {
+        "name": "cohost_user_ids",
+        "type": "array",
+        "arg": "cohosts"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "createSocialClubEvent"
+    ]
+  },
+  {
+    "path": "/delete_channel_message",
+    "fn": "deleteChannelMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "message_id",
+        "type": "string",
+        "arg": "messageId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteChannelMessage"
+    ]
+  },
+  {
+    "path": "/delete_club",
+    "fn": "deleteClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "invite_code",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "slug",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "query_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "query_result_position",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteClub"
+    ]
+  },
+  {
+    "path": "/delete_conversation",
+    "fn": "deleteConversation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteConversation"
+    ]
+  },
+  {
+    "path": "/delete_conversation_segment",
+    "fn": "deleteConversationSegment",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_id",
+        "type": "string",
+        "arg": "segmentId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteConversationSegment"
+    ]
+  },
+  {
+    "path": "/delete_event",
+    "fn": "deleteEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "description",
+        "nullable": true,
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "event_hashid",
+        "nullable": true,
+        "type": "string",
+        "arg": "eventHashId"
+      },
+      {
+        "name": "event_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "memberOnly"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string"
+      },
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "guests"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteEvent"
+    ]
+  },
+  {
+    "path": "/delete_replay",
+    "fn": "deleteReplay",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteReplay"
+    ]
+  },
+  {
+    "path": "/delete_share",
+    "fn": "deleteShare",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "share_id",
+        "type": "string",
+        "arg": "shareId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteShare"
+    ]
+  },
+  {
+    "path": "/delete_social_club",
+    "fn": "deleteSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteSocialClub"
+    ]
+  },
+  {
+    "path": "/delete_social_club_event",
+    "fn": "deleteSocialClubEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteSocialClubEvent"
+    ]
+  },
+  {
+    "path": "/delete_social_club_message",
+    "fn": "deleteSocialClubMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "message_id",
+        "type": "string",
+        "arg": "messageId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "deleteSocialClubMessage"
+    ]
+  },
+  {
+    "path": "/disable_channel_clips",
+    "fn": "disableChannelClips",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "disableChannelClips"
+    ]
+  },
+  {
+    "path": "/disable_channel_messages",
+    "fn": "disableChannelMessages",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "client_leave_reason",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "disableChannelMessages"
+    ]
+  },
+  {
+    "path": "/disable_message_requests",
+    "fn": "disableMessageRequests",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "disableMessageRequests"
+    ]
+  },
+  {
+    "path": "/disable_replay",
+    "fn": "disableReplay",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "disableReplay"
+    ]
+  },
+  {
+    "path": "/download_replay_audio",
+    "fn": "downloadReplayAudio",
+    "method": "GET",
+    "query": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "downloadReplayAudio"
+    ]
+  },
+  {
+    "path": "/edit_event",
+    "fn": "editEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "event_hashid",
+        "nullable": true,
+        "type": "string",
+        "arg": "eventHashId"
+      },
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "memberOnly"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "startDate"
+      },
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "userIds"
+      },
+      {
+        "name": "is_replay_enabled",
+        "type": "integer",
+        "enum": [
+          0,
+          1
+        ],
+        "arg": "isReplayEnabled"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "editEvent"
+    ]
+  },
+  {
+    "path": "/edit_social_club_event",
+    "fn": "editSocialClubEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "is_replay_enabled",
+        "type": "boolean",
+        "arg": "isReplayEnabled"
+      },
+      {
+        "name": "timezone_identifier",
+        "type": "string",
+        "arg": "timezone"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "arg": "isMemberOnly"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "arg": "title"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "recurrence_type",
+        "type": "string",
+        "arg": "recurrenceType"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "timeStartEpoch"
+      },
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "cohost_user_ids",
+        "type": "array",
+        "arg": "cohosts"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "editSocialClubEvent"
+    ]
+  },
+  {
+    "path": "/emoji_reaction",
+    "fn": "emojiReaction",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "emoji",
+        "type": "string",
+        "arg": "emoji"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "emojiReaction"
+    ]
+  },
+  {
+    "path": "/enable_channel_messages",
+    "fn": "enableChannelMessages",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "client_leave_reason",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "enableChannelMessages"
+    ]
+  },
+  {
+    "path": "/enable_message_requests",
+    "fn": "enableMessageRequests",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "enableMessageRequests"
+    ]
+  },
+  {
+    "path": "/end_channel",
+    "fn": "endChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "endChannel"
+    ]
+  },
+  {
+    "path": "/expand_activities",
+    "fn": "expandActivities",
+    "method": "GET",
+    "query": [
+      {
+        "name": "expanded_activity_id",
+        "type": "string"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "expandActivities"
+    ]
+  },
+  {
+    "path": "/expand_social_club_message_emoji_reactions",
+    "fn": "expandSocialClubMessageEmojiReactions",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "message_id",
+        "type": "string",
+        "arg": "messageId"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "expandSocialClubMessageEmojiReactions"
+    ]
+  },
+  {
+    "path": "/follow",
+    "fn": "followUser",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 9
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "user_id",
+        "type": "object"
+      },
+      {
+        "name": "user_ids",
+        "nullable": true,
+        "type": "array",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "type": "string",
+        "arg": "loggingContext"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "followUser"
+    ]
+  },
+  {
+    "path": "/follow_club",
+    "fn": "followClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "sourceTopicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "followClub"
+    ]
+  },
+  {
+    "path": "/get_actionable_notifications",
+    "fn": "getActionableNotifications",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getActionableNotifications"
+    ]
+  },
+  {
+    "path": "/get_activities",
+    "fn": "getActivities",
+    "method": "GET",
+    "query": [
+      {
+        "name": "next_cursor",
+        "type": "string",
+        "default": "",
+        "arg": "nextCursor"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getActivities"
+    ]
+  },
+  {
+    "path": "/get_all_topics",
+    "fn": "getAllTopics",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getAllTopics"
+    ]
+  },
+  {
+    "path": "/get_all_topics_annotated",
+    "fn": "getAllTopicsAnnotated",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getAllTopicsAnnotated"
+    ]
+  },
+  {
+    "path": "/get_all_topics_by_category",
+    "fn": "getAllTopicsByCategory",
+    "method": "GET",
+    "query": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 49,
+        "arg": "source"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 150,
+        "arg": "pageSize"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getAllTopicsByCategory"
+    ]
+  },
+  {
+    "path": "/get_blocked_users",
+    "fn": "getBlockedUsers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getBlockedUsers"
+    ]
+  },
+  {
+    "path": "/get_channel",
+    "fn": "getChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getChannel"
+    ]
+  },
+  {
+    "path": "/get_channel_messages",
+    "fn": "getChannelMessages",
+    "method": "GET",
+    "query": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "is_chronological_order",
+        "type": "integer",
+        "default": 0,
+        "arg": "isChronologicalOrder"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getChannelMessages"
+    ]
+  },
+  {
+    "path": "/get_channel_replayers",
+    "fn": "getChannelReplayers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getChannelReplayers"
+    ]
+  },
+  {
+    "path": "/get_channel_shares",
+    "fn": "getChannelShares",
+    "method": "GET",
+    "query": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getChannelShares"
+    ]
+  },
+  {
+    "path": "/get_channels",
+    "fn": "getChannels",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "anonymousUserHeader": true,
+    "fns": [
+      "getChannels"
+    ]
+  },
+  {
+    "path": "/get_chat_bar",
+    "fn": "getChatBar",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getChatBar"
+    ]
+  },
+  {
+    "path": "/get_chat_messages",
+    "fn": "getChatMessages",
+    "method": "GET",
+    "query": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "arg": "chatId"
+      },
+      {
+        "name": "end_message_id",
+        "type": "string",
+        "arg": "endMessageId"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getChatMessages"
+    ]
+  },
+  {
+    "path": "/get_chats",
+    "fn": "getChats",
+    "method": "GET",
+    "query": [
+      {
+        "name": "location",
+        "type": "string",
+        "arg": "location"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getChats"
+    ]
+  },
+  {
+    "path": "/get_club",
+    "fn": "getClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "sourceTopicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getClub"
+    ]
+  },
+  {
+    "path": "/get_club_members",
+    "fn": "getClubMembers",
+    "method": "GET",
+    "query": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "return_followers",
+        "type": "string",
+        "arg": "returnFollowers"
+      },
+      {
+        "name": "return_members",
+        "type": "array",
+        "arg": "returnMembers"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getClubMembers"
+    ]
+  },
+  {
+    "path": "/get_club_nominations",
+    "fn": "getClubNominations",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getClubNominations"
+    ]
+  },
+  {
+    "path": "/get_clubs",
+    "fn": "getClubs",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "is_startable_only",
+        "type": "boolean"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getClubs"
+    ]
+  },
+  {
+    "path": "/get_clubs_for_topic",
+    "fn": "getClubsForTopic",
+    "method": "GET",
+    "query": [
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "default": 1,
+        "arg": "topicId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getClubsForTopic"
+    ]
+  },
+  {
+    "path": "/get_conversation",
+    "fn": "getConversation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getConversation"
+    ]
+  },
+  {
+    "path": "/get_conversations",
+    "fn": "getConversations",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_private_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "isPrivateOnly"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getConversations"
+    ]
+  },
+  {
+    "path": "/get_create_channel_targets",
+    "fn": "getCreateChannelTargets",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getCreateChannelTargets"
+    ]
+  },
+  {
+    "path": "/get_create_game_channel_targets",
+    "fn": "getCreateGameChannelTargets",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getCreateGameChannelTargets"
+    ]
+  },
+  {
+    "path": "/get_dm_conversation_requests",
+    "fn": "getDMConversationRequests",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getDMConversationRequests"
+    ]
+  },
+  {
+    "path": "/get_entities_for_topic",
+    "fn": "getEntitiesForTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      },
+      {
+        "name": "limit_to_object_types",
+        "type": "string",
+        "arg": "limitToObjectTypes"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getEntitiesForTopic"
+    ]
+  },
+  {
+    "path": "/get_event",
+    "fn": "getEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "description",
+        "nullable": true,
+        "type": "string",
+        "arg": "description"
+      },
+      {
+        "name": "event_hashid",
+        "nullable": true,
+        "type": "string",
+        "arg": "eventHashId"
+      },
+      {
+        "name": "event_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "is_member_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "memberOnly"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "startDate"
+      },
+      {
+        "name": "user_ids",
+        "type": "array",
+        "arg": "guests"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getEvent"
+    ]
+  },
+  {
+    "path": "/get_events",
+    "fn": "getEvents",
+    "method": "GET",
+    "query": [
+      {
+        "name": "page_size",
+        "type": "object"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      },
+      {
+        "name": "is_filtered",
+        "type": "boolean",
+        "default": true,
+        "arg": "isFiltered"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getEvents"
+    ]
+  },
+  {
+    "path": "/get_events_for_club",
+    "fn": "getEventsForClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getEventsForClub"
+    ]
+  },
+  {
+    "path": "/get_events_for_user",
+    "fn": "getEventsForUser",
+    "method": "GET",
+    "query": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getEventsForUser"
+    ]
+  },
+  {
+    "path": "/get_feed_v3",
+    "fn": "getFeed",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "next_cursor",
+        "type": "string",
+        "default": "",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "anonymousUserHeader": true,
+    "fns": [
+      "getFeed"
+    ]
+  },
+  {
+    "path": "/get_followers",
+    "fn": "getFollowers",
+    "method": "GET",
+    "query": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "userId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 50,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "anonymousUserHeader": true,
+    "fns": [
+      "getFollowers"
+    ]
+  },
+  {
+    "path": "/get_followers_to_follow",
+    "fn": "getFollowersToFollow",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getFollowersToFollow"
+    ]
+  },
+  {
+    "path": "/get_following",
+    "fn": "getFollowing",
+    "method": "GET",
+    "query": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "userId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 50,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getFollowing"
+    ]
+  },
+  {
+    "path": "/get_group_suggested_invites",
+    "fn": "getGroupSuggestedInvites",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getGroupSuggestedInvites"
+    ]
+  },
+  {
+    "path": "/get_handraise_queue",
+    "fn": "getHandraiseQueue",
+    "method": "GET",
+    "query": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getHandraiseQueue"
+    ]
+  },
+  {
+    "path": "/get_hyperview",
+    "fn": "getHyperview",
+    "method": "GET",
+    "query": [
+      {
+        "name": "params",
+        "type": "object"
+      },
+      {
+        "name": "pixel_ratio",
+        "type": "integer",
+        "default": 3,
+        "arg": "pixelRatio"
+      },
+      {
+        "name": "visual_style",
+        "type": "string",
+        "default": "dark",
+        "arg": "visualStyle"
+      },
+      {
+        "name": "view_name",
+        "type": "string",
+        "arg": "viewName"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getHyperview"
+    ]
+  },
+  {
+    "path": "/get_initiated_waves",
+    "fn": "getInitiatedWaves",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getInitiatedWaves"
+    ]
+  },
+  {
+    "path": "/get_language_preferences",
+    "fn": "getLanguagePreferences",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getLanguagePreferences"
+    ]
+  },
+  {
+    "path": "/get_mutual_follows",
+    "fn": "getMutualFollows",
+    "method": "GET",
+    "query": [
+      {
+        "name": "user_id",
+        "type": "object"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 50,
+        "arg": "page_size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getMutualFollows"
+    ]
+  },
+  {
+    "path": "/get_notifications",
+    "fn": "getNotifications",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getNotifications"
+    ]
+  },
+  {
+    "path": "/get_num_social_club_waitlist_users",
+    "fn": "getNumSocialClubWaitlistUsers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getNumSocialClubWaitlistUsers"
+    ]
+  },
+  {
+    "path": "/get_profile",
+    "fn": "getUser",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getUser"
+    ]
+  },
+  {
+    "path": "/get_profile_feed",
+    "fn": "getProfileFeed",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getProfileFeed"
+    ]
+  },
+  {
+    "path": "/get_received_waves",
+    "fn": "getReceivedWaves",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getReceivedWaves"
+    ]
+  },
+  {
+    "path": "/get_recent_channels_speakers",
+    "fn": "getRecentChannelsSpeakers",
+    "method": "GET",
+    "query": [
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getRecentChannelsSpeakers"
+    ]
+  },
+  {
+    "path": "/get_replay_chunk",
+    "fn": "getReplayChunk",
+    "method": "GET",
+    "query": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "chunk_id",
+        "type": "string",
+        "arg": "chunk_id"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getReplayChunk"
+    ]
+  },
+  {
+    "path": "/get_replays",
+    "fn": "getReplays",
+    "method": "GET",
+    "query": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getReplays"
+    ]
+  },
+  {
+    "path": "/get_saved_replays",
+    "fn": "getSavedReplays",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getSavedReplays"
+    ]
+  },
+  {
+    "path": "/get_settings",
+    "fn": "getSettings",
+    "method": "GET",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getSettings"
+    ]
+  },
+  {
+    "path": "/get_social_club",
+    "fn": "getSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "default": -1,
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 50,
+        "arg": "source"
+      },
+      {
+        "name": "is_for_social_club_open",
+        "type": "boolean",
+        "default": true,
+        "arg": "is_for_social_club_open"
+      },
+      {
+        "name": "has_finished_onboarding_flow",
+        "type": "boolean",
+        "arg": "hasFinishedOnBoardingFlow"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClub"
+    ]
+  },
+  {
+    "path": "/get_social_club_events",
+    "fn": "getSocialClubEvents",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getSocialClubEvents"
+    ]
+  },
+  {
+    "path": "/get_social_club_ignored_waitlist",
+    "fn": "getSocialClubIgnoredWaitlist",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 61,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubIgnoredWaitlist"
+    ]
+  },
+  {
+    "path": "/get_social_club_link",
+    "fn": "getSocialClubLink",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubLink"
+    ]
+  },
+  {
+    "path": "/get_social_club_location",
+    "fn": "getSocialClubLocation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubLocation"
+    ]
+  },
+  {
+    "path": "/get_social_club_members",
+    "fn": "getSocialClubMembers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_for_social_club_open",
+        "type": "boolean",
+        "arg": "isForSocialClubOpen"
+      },
+      {
+        "name": "admins_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "adminsOnly"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubMembers"
+    ]
+  },
+  {
+    "path": "/get_social_club_message_thread",
+    "fn": "getSocialClubMessageThread",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "message_id_str",
+        "type": "string",
+        "arg": "messageIdStr"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubMessageThread"
+    ]
+  },
+  {
+    "path": "/get_social_club_messages",
+    "fn": "getSocialClubMessages",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubMessages"
+    ]
+  },
+  {
+    "path": "/get_social_club_prompt",
+    "fn": "getSocialClubPrompt",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubPrompt"
+    ]
+  },
+  {
+    "path": "/get_social_club_question",
+    "fn": "getSocialClubQuestion",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubQuestion"
+    ]
+  },
+  {
+    "path": "/get_social_club_users_and_contacts_for_invites",
+    "fn": "getSocialClubUsersAndContactsForInvites",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "contacts",
+        "type": "array",
+        "arg": "contacts"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "next_cursor",
+        "nullable": true,
+        "type": "string",
+        "arg": "nextCursor"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubUsersAndContactsForInvites"
+    ]
+  },
+  {
+    "path": "/get_social_club_waitlist",
+    "fn": "getSocialClubWaitlist",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 61,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSocialClubWaitlist"
+    ]
+  },
+  {
+    "path": "/get_suggested_follows_all",
+    "fn": "getSuggestedFollows",
+    "method": "GET",
+    "query": [
+      {
+        "name": "in_onboarding",
+        "type": "boolean",
+        "default": false,
+        "arg": "onBoarding"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getSuggestedFollows"
+    ]
+  },
+  {
+    "path": "/get_suggested_invites",
+    "fn": "getSuggestedInvites",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "upload_contacts",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "name": "contacts",
+        "type": "array"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSuggestedInvites"
+    ]
+  },
+  {
+    "path": "/get_suggested_speakers",
+    "fn": "getSuggestedSpeakers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSuggestedSpeakers"
+    ]
+  },
+  {
+    "path": "/get_suggested_speakers_for_new_channel",
+    "fn": "getSuggestedSpeakersForNewChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 25,
+        "arg": "source"
+      },
+      {
+        "name": "is_private",
+        "type": "boolean",
+        "default": false,
+        "arg": "isPrivate"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getSuggestedSpeakersForNewChannel"
+    ]
+  },
+  {
+    "path": "/get_topic",
+    "fn": "getTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "is_public",
+        "nullable": true,
+        "type": "boolean",
+        "fixed": null
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getTopic"
+    ]
+  },
+  {
+    "path": "/get_user_badges",
+    "fn": "getUserBadges",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getUserBadges"
+    ]
+  },
+  {
+    "path": "/get_user_social_clubs",
+    "fn": "getUserSocialClubs",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 48,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getUserSocialClubs"
+    ]
+  },
+  {
+    "path": "/get_users_and_contacts_to_invite",
+    "fn": "getUsersAndContactsToInvite",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "contacts",
+        "type": "array",
+        "arg": "contacts"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getUsersAndContactsToInvite"
+    ]
+  },
+  {
+    "path": "/get_users_for_topic",
+    "fn": "getUsersForTopic",
+    "method": "GET",
+    "query": [
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "default": 1,
+        "arg": "topicId"
+      },
+      {
+        "name": "page_size",
+        "type": "integer",
+        "default": 25,
+        "arg": "size"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "default": 1,
+        "arg": "page"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "getUsersForTopic"
+    ]
+  },
+  {
+    "path": "/gif_reaction",
+    "fn": "gifReaction",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "giphy_id",
+        "type": "string",
+        "arg": "giphyId"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "action",
+        "type": "string",
+        "arg": "action"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "gifReaction"
+    ]
+  },
+  {
+    "path": "/grant_social_club_invites",
+    "fn": "grantSocialClubInvites",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "num_invites",
+        "type": "integer",
+        "arg": "numInvites"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "grantSocialClubInvites"
+    ]
+  },
+  {
+    "path": "/hide_channel",
+    "fn": "hideChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "hide",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "hideChannel"
+    ]
+  },
+  {
+    "path": "/hide_dm_conversation_request",
+    "fn": "hideDMConversationRequest",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "hideDMConversationRequest"
+    ]
+  },
+  {
+    "path": "/hide_replay",
+    "fn": "hideReplay",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "hideReplay"
+    ]
+  },
+  {
+    "path": "/hide_self_from_replay_audience",
+    "fn": "hideSelfFromReplayAudience",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "hideSelfFromReplayAudience"
+    ]
+  },
+  {
+    "path": "/ignore_actionable_notification",
+    "fn": "ignoreActionableNotification",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "actionable_notification_id",
+        "type": "string",
+        "arg": "actionableNotificationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "ignoreActionableNotification"
+    ]
+  },
+  {
+    "path": "/ignore_follow",
+    "fn": "ignoreFollow",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "logging_context",
+        "type": "string",
+        "arg": "loggingContext"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "ignoreFollow"
+    ]
+  },
+  {
+    "path": "/ignore_social_club_waitlist_user",
+    "fn": "ignoreSocialClubWaitlistUser",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 61,
+        "arg": "source"
+      },
+      {
+        "name": "user_profile_id",
+        "type": "string",
+        "arg": "userProfileId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "ignoreSocialClubWaitlistUser"
+    ]
+  },
+  {
+    "path": "/invite_speaker",
+    "fn": "inviteSpeaker",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      },
+      {
+        "name": "channel",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "inviteSpeaker"
+    ]
+  },
+  {
+    "path": "/invite_to_app",
+    "fn": "inviteToApp",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "name",
+        "type": "string",
+        "default": "User"
+      },
+      {
+        "name": "phone_number",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "inviteToApp"
+    ]
+  },
+  {
+    "path": "/invite_to_conversation",
+    "fn": "inviteToConversation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "inviteToConversation"
+    ]
+  },
+  {
+    "path": "/invite_to_existing_channel",
+    "fn": "inviteToExistingChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "object"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "inviteToExistingChannel"
+    ]
+  },
+  {
+    "path": "/join_channel",
+    "fn": "joinChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "logging_context",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinChannel"
+    ]
+  },
+  {
+    "path": "/join_club",
+    "fn": "joinClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "reason",
+        "nullable": true,
+        "type": "string",
+        "arg": "reason"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinClub"
+    ]
+  },
+  {
+    "path": "/join_replay_channel",
+    "fn": "joinReplayChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinReplayChannel"
+    ]
+  },
+  {
+    "path": "/join_social_club",
+    "fn": "joinSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinSocialClub"
+    ]
+  },
+  {
+    "path": "/join_social_club_lounge",
+    "fn": "joinSocialClubLounge",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 49,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinSocialClubLounge"
+    ]
+  },
+  {
+    "path": "/join_social_club_recurring_room",
+    "fn": "joinSocialClubRecurringRoom",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinSocialClubRecurringRoom"
+    ]
+  },
+  {
+    "path": "/join_social_club_waitlist",
+    "fn": "joinSocialClubWaitlist",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 17,
+        "arg": "source"
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "arg": "reason"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "joinSocialClubWaitlist"
+    ]
+  },
+  {
+    "path": "/leave_channel",
+    "fn": "leaveChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "leaveChannel"
+    ]
+  },
+  {
+    "path": "/leave_social_club",
+    "fn": "leaveSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_for_social_club_open",
+        "type": "boolean",
+        "default": false,
+        "arg": "isForSocialClubOpen"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "leaveSocialClub"
+    ]
+  },
+  {
+    "path": "/leave_social_club_waitlist",
+    "fn": "leaveSocialClubWaitlist",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "leaveSocialClubWaitlist"
+    ]
+  },
+  {
+    "path": "/make_channel_private",
+    "fn": "makeChannelPrivate",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "makeChannelPrivate"
+    ]
+  },
+  {
+    "path": "/make_channel_public",
+    "fn": "makeChannelPublic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "makeChannelPublic"
+    ]
+  },
+  {
+    "path": "/make_channel_social",
+    "fn": "makeChannelSocial",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "channel_id",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "makeChannelSocial"
+    ]
+  },
+  {
+    "path": "/make_moderator",
+    "fn": "makeModerator",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      },
+      {
+        "name": "channel",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "makeModerator"
+    ]
+  },
+  {
+    "path": "/mark_conversation_segment_listened",
+    "fn": "markConversationSegmentListened",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_id",
+        "type": "string",
+        "arg": "segmentId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "markConversationSegmentListened"
+    ]
+  },
+  {
+    "path": "/mark_dm_conversation_request_as_seen",
+    "fn": "markDMConversationRequestAsSeen",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "markDMConversationRequestAsSeen"
+    ]
+  },
+  {
+    "path": "/me",
+    "fn": "getProfile",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "return_blocked_ids",
+        "type": "boolean",
+        "default": true,
+        "arg": "includeBlocked"
+      },
+      {
+        "name": "timezone_identifier",
+        "type": "string",
+        "arg": "timezone"
+      },
+      {
+        "name": "return_following_ids",
+        "type": "boolean",
+        "default": true,
+        "arg": "includeFollowings"
+      },
+      {
+        "name": "return_requested_following_ids",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "getProfile"
+    ]
+  },
+  {
+    "path": "/mute_speaker",
+    "fn": "muteSpeaker",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "user_id",
+        "type": "integer"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "muteSpeaker"
+    ]
+  },
+  {
+    "path": "/perform_hyperview_action",
+    "fn": "performHyperviewAction",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "visual_style",
+        "type": "string",
+        "default": "dark",
+        "arg": "visualStyle"
+      },
+      {
+        "name": "pixel_ratio",
+        "type": "integer",
+        "default": 3,
+        "arg": "pixelRatio"
+      },
+      {
+        "name": "params",
+        "type": "string",
+        "default": "{}",
+        "arg": "params"
+      },
+      {
+        "name": "action_name",
+        "type": "string",
+        "arg": "actionName"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "performHyperviewAction"
+    ]
+  },
+  {
+    "path": "/pin_social_club",
+    "fn": "pinSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_pinned",
+        "type": "boolean",
+        "arg": "isPinned"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "pinSocialClub"
+    ]
+  },
+  {
+    "path": "/record_action_trails",
+    "fn": "recordActionTrails",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "action_trails",
+        "type": "array"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "recordActionTrails"
+    ]
+  },
+  {
+    "path": "/reject_club_nomination",
+    "fn": "rejectClubNomination",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "invite_nomination_id",
+        "type": "string",
+        "arg": "inviteNominationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "rejectClubNomination"
+    ]
+  },
+  {
+    "path": "/reject_follow",
+    "fn": "rejectFollow",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "username",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "source",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "rejectFollow"
+    ]
+  },
+  {
+    "path": "/reject_speaker_invite",
+    "fn": "rejectSpeakerInvite",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "user_id",
+        "type": "integer"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "rejectSpeakerInvite"
+    ]
+  },
+  {
+    "path": "/rejoin_social_club",
+    "fn": "rejoinSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 4,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "rejoinSocialClub"
+    ]
+  },
+  {
+    "path": "/remove_channel_link",
+    "fn": "removeChannelLink",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "link_id",
+        "type": "string",
+        "arg": "linkId"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeChannelLink"
+    ]
+  },
+  {
+    "path": "/remove_chat_member",
+    "fn": "removeChatMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "arg": "chatId"
+      },
+      {
+        "name": "member_user_profile_id",
+        "type": "string",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeChatMember"
+    ]
+  },
+  {
+    "path": "/remove_club_admin",
+    "fn": "removeClubAdmin",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeClubAdmin"
+    ]
+  },
+  {
+    "path": "/remove_club_leader",
+    "fn": "removeClubLeader",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeClubLeader"
+    ]
+  },
+  {
+    "path": "/remove_club_member",
+    "fn": "removeClubMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeClubMember"
+    ]
+  },
+  {
+    "path": "/remove_club_topic",
+    "fn": "removeClubTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeClubTopic"
+    ]
+  },
+  {
+    "path": "/remove_conversation_segment_attachment",
+    "fn": "removeConversationSegmentAttachment",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_id",
+        "type": "string",
+        "arg": "segmentId"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeConversationSegmentAttachment"
+    ]
+  },
+  {
+    "path": "/remove_social_club_location",
+    "fn": "removeSocialClubLocation",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 73,
+        "arg": "source"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeSocialClubLocation"
+    ]
+  },
+  {
+    "path": "/remove_social_club_member",
+    "fn": "removeSocialClubMember",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeSocialClubMember"
+    ]
+  },
+  {
+    "path": "/remove_social_club_pinned_chat",
+    "fn": "removeSocialClubPinnedChat",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "pinned_message_id",
+        "type": "string",
+        "arg": "pinnedMessageId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeSocialClubPinnedChat"
+    ]
+  },
+  {
+    "path": "/remove_social_club_recurring_room",
+    "fn": "removeSocialClubRecurringRoom",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeSocialClubRecurringRoom"
+    ]
+  },
+  {
+    "path": "/remove_social_club_topic",
+    "fn": "removeSocialClubTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 49,
+        "arg": "source"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeSocialClubTopic"
+    ]
+  },
+  {
+    "path": "/remove_user_topic",
+    "fn": "removeUserTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "fixed": null
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      },
+      {
+        "name": "is_public",
+        "nullable": true,
+        "type": "boolean",
+        "fixed": null
+      },
+      {
+        "name": "logging_context",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "removeUserTopic"
+    ]
+  },
+  {
+    "path": "/replay_active_ping",
+    "fn": "replayActivePing",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "current_playback_offset",
+        "type": "integer",
+        "arg": "currentPlaybackOffset"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "replayActivePing"
+    ]
+  },
+  {
+    "path": "/report_incident",
+    "fn": "reportIncident",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      },
+      {
+        "name": "channel",
+        "type": "string"
+      },
+      {
+        "name": "incident_type",
+        "type": "string"
+      },
+      {
+        "name": "incident_description",
+        "type": "string"
+      },
+      {
+        "name": "email",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "reportIncident"
+    ]
+  },
+  {
+    "path": "/resend_phone_number_auth",
+    "fn": "requestMobileAuthAgain",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "phone_number",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "requestMobileAuthAgain"
+    ]
+  },
+  {
+    "path": "/rsvp_event",
+    "fn": "RSVPEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "is_attending",
+        "type": "boolean",
+        "arg": "isAttending"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "RSVPEvent"
+    ]
+  },
+  {
+    "path": "/rsvp_social_club_event",
+    "fn": "rsvpSocialClubEvent",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "event_id",
+        "type": "integer",
+        "arg": "eventId"
+      },
+      {
+        "name": "rsvp_status",
+        "type": "string",
+        "arg": "rsvpStatus"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "rsvpSocialClubEvent"
+    ]
+  },
+  {
+    "path": "/save_replay",
+    "fn": "saveReplay",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "saveReplay"
+    ]
+  },
+  {
+    "path": "/search",
+    "fn": "search",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "limit_to_object_types",
+        "type": "string",
+        "arg": "limitToObjectTypes"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "search"
+    ]
+  },
+  {
+    "path": "/search_chat_recipients",
+    "fn": "searchChatRecipients",
+    "method": "GET",
+    "query": [
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "searchChatRecipients"
+    ]
+  },
+  {
+    "path": "/search_club_members",
+    "fn": "searchClubMembers",
+    "method": "GET",
+    "query": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "arg": "query"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "searchClubMembers"
+    ]
+  },
+  {
+    "path": "/search_clubs",
+    "fn": "searchClubs",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "cofollows_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyCoFollows"
+      },
+      {
+        "name": "followers_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyFollowers"
+      },
+      {
+        "name": "following_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyFollowing"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "searchClubs"
+    ]
+  },
+  {
+    "path": "/search_social_club_members",
+    "fn": "searchSocialClubMembers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "query",
+        "type": "string",
+        "arg": "query"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_for_social_club_open",
+        "type": "boolean",
+        "arg": "isForSocialClubOpen"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "searchSocialClubMembers"
+    ]
+  },
+  {
+    "path": "/search_topics",
+    "fn": "searchTopics",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "limit_to_object_types",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "cofollows_only",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "following_only",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "followers_only",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "searchTopics"
+    ]
+  },
+  {
+    "path": "/search_users",
+    "fn": "searchUsers",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "cofollows_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyCoFollows"
+      },
+      {
+        "name": "followers_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyFollowers"
+      },
+      {
+        "name": "following_only",
+        "type": "boolean",
+        "default": false,
+        "arg": "onlyFollowing"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "searchUsers"
+    ]
+  },
+  {
+    "path": "/search_users_to_invite_to_club",
+    "fn": "searchUsersToInviteToClub",
+    "method": "GET",
+    "query": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "default": "",
+        "arg": "query"
+      }
+    ],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "searchUsersToInviteToClub"
+    ]
+  },
+  {
+    "path": "/search_users_to_invite_to_social_club",
+    "fn": "searchUsersToInviteToSocialClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "query",
+        "type": "string",
+        "arg": "query"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "searchUsersToInviteToSocialClub"
+    ]
+  },
+  {
+    "path": "/send_channel_message",
+    "fn": "sendChannelMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendChannelMessage"
+    ]
+  },
+  {
+    "path": "/send_chat_message",
+    "fn": "sendChatMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "chat_id",
+        "type": "object"
+      },
+      {
+        "name": "message_body",
+        "type": "string",
+        "arg": "messageBody"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendChatMessage"
+    ]
+  },
+  {
+    "path": "/send_conversation_emoji_reaction",
+    "fn": "sendConversationEmojiReaction",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "segment_id",
+        "type": "object"
+      },
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      },
+      {
+        "name": "emoji",
+        "type": "string",
+        "arg": "emoji"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendConversationEmojiReaction"
+    ]
+  },
+  {
+    "path": "/send_social_club_message",
+    "fn": "sendSocialClubMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendSocialClubMessage"
+    ]
+  },
+  {
+    "path": "/send_social_club_message_emoji_reaction",
+    "fn": "sendSocialClubMessageEmojiReaction",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "message_id",
+        "type": "string",
+        "arg": "messageId"
+      },
+      {
+        "name": "emoji_id",
+        "type": "string",
+        "arg": "emojiId"
+      },
+      {
+        "name": "add_reaction",
+        "type": "string",
+        "arg": "addReaction"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendSocialClubMessageEmojiReaction"
+    ]
+  },
+  {
+    "path": "/send_social_club_message_with_photo",
+    "fn": "sendSocialClubMessageWithPhoto",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "image",
+        "type": "string",
+        "format": "binary"
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "sendSocialClubMessageWithPhoto"
+    ]
+  },
+  {
+    "path": "/send_social_club_threaded_message",
+    "fn": "sendSocialClubThreadedMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      },
+      {
+        "name": "message_id_str",
+        "type": "string",
+        "arg": "messageIdStr"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendSocialClubThreadedMessage"
+    ]
+  },
+  {
+    "path": "/send_wave",
+    "fn": "sendWave",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "to_user_profile_id",
+        "type": "string",
+        "arg": "toUserProfileId"
+      },
+      {
+        "name": "source",
+        "type": "integer",
+        "default": 19,
+        "arg": "source"
+      },
+      {
+        "name": "social_club_message_id",
+        "nullable": true,
+        "type": "string",
+        "arg": "socialClubMessageId"
+      },
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "sendWave"
+    ]
+  },
+  {
+    "path": "/set_channel_title",
+    "fn": "setChannelTitle",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "title",
+        "type": "string",
+        "arg": "title"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setChannelTitle"
+    ]
+  },
+  {
+    "path": "/set_social_club_membership_state",
+    "fn": "setSocialClubMembershipState",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "arg": "userId"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_admin",
+        "type": "boolean",
+        "arg": "isAdmin"
+      },
+      {
+        "name": "is_leader",
+        "type": "boolean",
+        "arg": "isLeader"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setSocialClubMembershipState"
+    ]
+  },
+  {
+    "path": "/set_social_club_num_member_invites",
+    "fn": "setSocialClubNumMemberInvites",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "num_member_invites",
+        "type": "integer",
+        "arg": "numInvites"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setSocialClubNumMemberInvites"
+    ]
+  },
+  {
+    "path": "/set_social_club_public_channel_settings",
+    "fn": "setSocialClubPublicChannelSettings",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "enabled",
+        "type": "boolean",
+        "arg": "enabled"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setSocialClubPublicChannelSettings"
+    ]
+  },
+  {
+    "path": "/set_social_club_question",
+    "fn": "setSocialClubQuestion",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "enabled",
+        "type": "boolean",
+        "arg": "enabled"
+      },
+      {
+        "name": "question_title",
+        "type": "string",
+        "arg": "questionTitle"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setSocialClubQuestion"
+    ]
+  },
+  {
+    "path": "/set_social_club_recurring_room",
+    "fn": "setSocialClubRecurringRoom",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "recurrence_type",
+        "type": "object"
+      },
+      {
+        "name": "day_of_week",
+        "type": "string",
+        "arg": "dayOfWeek"
+      },
+      {
+        "name": "timezone_identifier",
+        "type": "string",
+        "arg": "timezone"
+      },
+      {
+        "name": "time_of_day",
+        "type": "object"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "time_start_epoch",
+        "type": "string",
+        "arg": "timeStartEpoch"
+      },
+      {
+        "name": "occurrence_of_month",
+        "type": "string",
+        "arg": "occurrenceOfMonth"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "setSocialClubRecurringRoom"
+    ]
+  },
+  {
+    "path": "/share_channel",
+    "fn": "shareChannel",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "message",
+        "type": "string",
+        "arg": "message"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "shareChannel"
+    ]
+  },
+  {
+    "path": "/start_phone_number_auth",
+    "fn": "requestMobileAuth",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "phone_number",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "requestMobileAuth"
+    ]
+  },
+  {
+    "path": "/suspend_waves",
+    "fn": "suspendWaves",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "suspendWaves"
+    ]
+  },
+  {
+    "path": "/unblock",
+    "fn": "unblock",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "default": -1
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "unblock"
+    ]
+  },
+  {
+    "path": "/unfollow",
+    "fn": "unfollowUser",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "unfollowUser"
+    ]
+  },
+  {
+    "path": "/unfollow_club",
+    "fn": "unfollowClub",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "default": 1,
+        "arg": "clubId"
+      },
+      {
+        "name": "source_topic_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "sourceTopicId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "unfollowClub"
+    ]
+  },
+  {
+    "path": "/uninvite_speaker",
+    "fn": "uninviteSpeaker",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "user_id",
+        "type": "integer"
+      },
+      {
+        "name": "channel",
+        "type": "string"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "uninviteSpeaker"
+    ]
+  },
+  {
+    "path": "/unsave_replay",
+    "fn": "unsaveReplay",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "unsaveReplay"
+    ]
+  },
+  {
+    "path": "/unsuspend_waves",
+    "fn": "unsuspendWaves",
+    "method": "POST",
+    "query": [],
+    "body": [],
+    "notes": [],
+    "fns": [
+      "unsuspendWaves"
+    ]
+  },
+  {
+    "path": "/update_bio",
+    "fn": "updateBio",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "bio",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateBio"
+    ]
+  },
+  {
+    "path": "/update_channel_topics",
+    "fn": "updateChannelTopics",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "channel",
+        "type": "string",
+        "arg": "channel"
+      },
+      {
+        "name": "topic_ids",
+        "type": "array",
+        "arg": "topicIds"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateChannelTopics"
+    ]
+  },
+  {
+    "path": "/update_club_description",
+    "fn": "updateClubDescription",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateClubDescription"
+    ]
+  },
+  {
+    "path": "/update_club_photo",
+    "fn": "updateClubPhoto",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer"
+      },
+      {
+        "name": "file",
+        "type": "string",
+        "format": "binary"
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "updateClubPhoto"
+    ]
+  },
+  {
+    "path": "/update_club_rules",
+    "fn": "updateClubRules",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "rules",
+        "type": "string",
+        "arg": "rules"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateClubRules"
+    ]
+  },
+  {
+    "path": "/update_club_topics",
+    "fn": "updateClubTopics",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "topic_ids",
+        "type": "array",
+        "arg": "topicIds"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateClubTopics"
+    ]
+  },
+  {
+    "path": "/update_conversation_request_mode",
+    "fn": "updateConversationRequestMode",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_request_mode",
+        "type": "string",
+        "arg": "conversationRequestMode"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateConversationRequestMode"
+    ]
+  },
+  {
+    "path": "/update_conversation_title",
+    "fn": "updateConversationTitle",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "conversation_id",
+        "type": "string",
+        "arg": "conversationId"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "arg": "title"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateConversationTitle"
+    ]
+  },
+  {
+    "path": "/update_is_ask_to_join_allowed",
+    "fn": "updateIsAskToJoinAllowed",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "is_ask_to_join_allowed",
+        "type": "boolean",
+        "arg": "isAskToJoinAllowed"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateIsAskToJoinAllowed"
+    ]
+  },
+  {
+    "path": "/update_is_community",
+    "fn": "updateIsCommunity",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "is_community",
+        "type": "boolean",
+        "arg": "isCommunity"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateIsCommunity"
+    ]
+  },
+  {
+    "path": "/update_is_follow_allowed",
+    "fn": "updateIsFollowAllowed",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "is_follow_allowed",
+        "type": "boolean",
+        "arg": "isFollowAllowed"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateIsFollowAllowed"
+    ]
+  },
+  {
+    "path": "/update_is_membership_open",
+    "fn": "updateIsMembershipOpen",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "is_membership_open",
+        "type": "boolean",
+        "arg": "isMembershipOpen"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateIsMembershipOpen"
+    ]
+  },
+  {
+    "path": "/update_is_membership_private",
+    "fn": "updateIsMembershipPrivate",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "club_id",
+        "type": "integer",
+        "arg": "clubId"
+      },
+      {
+        "name": "is_membership_private",
+        "type": "boolean",
+        "arg": "isMembershipPrivate"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateIsMembershipPrivate"
+    ]
+  },
+  {
+    "path": "/update_language_preferences",
+    "fn": "updateLanguagePreferences",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "language_preferences",
+        "type": "string",
+        "arg": "languagePreferences"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateLanguagePreferences"
+    ]
+  },
+  {
+    "path": "/update_last_read_message",
+    "fn": "updateLastReadMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "chat_id",
+        "type": "object"
+      },
+      {
+        "name": "last_read_message_id",
+        "type": "string",
+        "arg": "lastReadMessageId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateLastReadMessage"
+    ]
+  },
+  {
+    "path": "/update_last_read_social_club_message",
+    "fn": "updateLastReadSocialClubMessage",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "object"
+      },
+      {
+        "name": "message_id",
+        "type": "string",
+        "arg": "messageId"
+      },
+      {
+        "name": "message_thread_id_str",
+        "type": "string",
+        "arg": "messageThreadIdStr"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateLastReadSocialClubMessage"
+    ]
+  },
+  {
+    "path": "/update_name",
+    "fn": "updateName",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "name",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateName"
+    ]
+  },
+  {
+    "path": "/update_notifications",
+    "fn": "updateNotifications",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "apn_token",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "enable_trending",
+        "type": "array"
+      },
+      {
+        "name": "frequency",
+        "type": "string",
+        "arg": "frequency"
+      },
+      {
+        "name": "is_sandbox",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "name": "pause_till",
+        "type": "array"
+      },
+      {
+        "name": "system_enabled",
+        "type": "integer",
+        "default": -1
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateNotifications"
+    ]
+  },
+  {
+    "path": "/update_nsfw_status",
+    "fn": "updateNsfwStatus",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "hide_nsfw",
+        "type": "string",
+        "arg": "hideNsfw"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateNsfwStatus"
+    ]
+  },
+  {
+    "path": "/update_photo",
+    "fn": "updateAvatar",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "file",
+        "type": "string",
+        "format": "binary"
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "updateAvatar"
+    ]
+  },
+  {
+    "path": "/update_social_club_description",
+    "fn": "updateSocialClubDescription",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "arg": "description"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubDescription"
+    ]
+  },
+  {
+    "path": "/update_social_club_invite_settings",
+    "fn": "updateSocialClubInviteSettings",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "is_automatic_invites_enabled",
+        "type": "boolean",
+        "arg": "isAutomaticInvitesEnabled"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubInviteSettings"
+    ]
+  },
+  {
+    "path": "/update_social_club_is_membership_hidden",
+    "fn": "updateSocialClubIsMembershipHidden",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_membership_hidden",
+        "type": "boolean",
+        "arg": "isMembershipHidden"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubIsMembershipHidden"
+    ]
+  },
+  {
+    "path": "/update_social_club_is_membership_open",
+    "fn": "updateSocialClubIsMembershipOpen",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "is_membership_open",
+        "type": "boolean",
+        "arg": "isMembershipOpen"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubIsMembershipOpen"
+    ]
+  },
+  {
+    "path": "/update_social_club_name",
+    "fn": "updateSocialClubName",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "name",
+        "type": "string",
+        "arg": "name"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubName"
+    ]
+  },
+  {
+    "path": "/update_social_club_photo",
+    "fn": "updateSocialClubPhoto",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer"
+      },
+      {
+        "name": "file",
+        "type": "string",
+        "format": "binary"
+      }
+    ],
+    "notes": [],
+    "multipart": true,
+    "fns": [
+      "updateSocialClubPhoto"
+    ]
+  },
+  {
+    "path": "/update_social_club_settings",
+    "fn": "updateSocialClubSettings",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "nullable": true,
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "create_rooms_permission",
+        "type": "string",
+        "arg": "createRoomsPermission"
+      },
+      {
+        "name": "speaking_permission",
+        "type": "string",
+        "arg": "speakingPermission"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubSettings"
+    ]
+  },
+  {
+    "path": "/update_social_club_waitlist",
+    "fn": "updateSocialClubWaitlist",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "waitlist_question_enabled",
+        "type": "boolean",
+        "default": false,
+        "arg": "waitlistQuestionEnabled"
+      },
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "waitlist_enabled",
+        "type": "boolean",
+        "arg": "waitlistEnabled"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubWaitlist"
+    ]
+  },
+  {
+    "path": "/update_social_club_waitlist_question",
+    "fn": "updateSocialClubWaitlistQuestion",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "social_club_id",
+        "type": "integer",
+        "arg": "socialClubId"
+      },
+      {
+        "name": "waitlist_question",
+        "type": "string",
+        "arg": "waitlistQuestion"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateSocialClubWaitlistQuestion"
+    ]
+  },
+  {
+    "path": "/update_user_topic",
+    "fn": "updateUserTopic",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "notification_type",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "arg": "topicId"
+      },
+      {
+        "name": "is_public",
+        "type": "boolean",
+        "arg": "isPublic"
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateUserTopic"
+    ]
+  },
+  {
+    "path": "/update_username",
+    "fn": "updateUsername",
+    "method": "POST",
+    "query": [],
+    "body": [
+      {
+        "name": "twitter_secret",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "twitter_token",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      },
+      {
+        "name": "username",
+        "nullable": true,
+        "type": "string",
+        "fixed": null
+      }
+    ],
+    "notes": [],
+    "fns": [
+      "updateUsername"
+    ]
+  }
+]

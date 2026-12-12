@@ -1,0 +1,22 @@
+.env
+
+# Clubdeck captures hold auth tokens and personal data; src/ is extracted app code (rebuild with asar-extract.mjs + deobf.mjs)
+clubdeck-api/logs/
+clubdeck-api/capture.jsonl
+clubdeck-api/src/
+.cache/
+
+# chtui build output
+chtui/chtui
+__pycache__/
+
+# Recordings, exported profiles and room data hold other people's voices and personal details
+*.wav
+chtui/profiles/
+chtui/anon-users/
+chtui/anon-users.csv
+chtui/diag-runs/
+participants.json
+
+# Decompiled Clubhouse app
+ch-re/
