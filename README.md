@@ -29,7 +29,7 @@ The screenshot is drawn with made-up people and rooms.
 With npm (a prebuilt universal macOS binary):
 
 ```sh
-npm install -g chtui
+npm install -g @lespaceman/chtui
 chtui
 ```
 

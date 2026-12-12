@@ -5,11 +5,11 @@ Clubhouse from the terminal: browse the rooms on your feed and your friends, joi
 Not affiliated with or endorsed by Clubhouse or Clubdeck.
 
 ```sh
-npm install -g chtui
+npm install -g @lespaceman/chtui
 chtui
 ```
 
-Or try it once with `npx chtui`.
+Or try it once with `npx @lespaceman/chtui`.
 
 ## Requirements
 
