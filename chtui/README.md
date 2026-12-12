@@ -10,7 +10,18 @@ A terminal app that signs in to Clubhouse, joins or starts a room, and streams a
 
 The screenshots are the app's own output drawn with made-up people and rooms; profile photos are replaced by initials.
 
-## Run
+## Install
+
+From npm, which ships a prebuilt binary for Apple silicon and Intel Macs:
+
+```sh
+npm install -g @lespaceman/chtui
+chtui
+```
+
+To try it without installing, run `npx @lespaceman/chtui`.
+
+Or build from source:
 
 ```sh
 cd chtui
@@ -18,7 +29,7 @@ go build -o chtui .
 ./chtui
 ```
 
-Requirements: macOS, Go 1.27 or newer, and `Clubdeck.app` in `/Applications` (pass `--clubdeck <path>` if it is elsewhere). Audio goes through the Agora SDK that ships inside Clubdeck.
+Requirements: macOS, Node 18 or newer for the npm package or Go 1.27 or newer to build, and `Clubdeck.app` in `/Applications` (pass `--clubdeck <path>` if it is elsewhere). Audio goes through the Agora SDK that ships inside Clubdeck.
 
 ## What it does
 
