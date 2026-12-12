@@ -20,3 +20,7 @@ participants.json
 
 # Decompiled Clubhouse app
 ch-re/
+
+# npm package build output
+npm/bin/chtui
+npm/*.tgz

@@ -15,6 +15,7 @@ The screenshot is drawn with made-up people and rooms.
 | `clubhouse-stream.mjs` | Starts a room and streams an audio file or input device into it. |
 | `clubhouse-gif.mjs` | Shows a Giphy GIF on your photo in a room. |
 | `clubhouse-native-worker.cjs` | The audio helper `clubhouse-stream.mjs` runs inside Clubdeck's Electron binary. |
+| `npm/` | The npm package: a small launcher plus `build.sh`, which builds the binary it ships. |
 | `clubdeck-net.mjs`, `clubdeck-capture.sh` | Show and log Clubdeck's network requests live. |
 
 ## Requirements
@@ -24,6 +25,15 @@ The screenshot is drawn with made-up people and rooms.
 - An OpenAI API key in `OPENAI_API_KEY`, only for the AI voice features.
 
 ## Quick start
+
+With npm (a prebuilt universal macOS binary):
+
+```sh
+npm install -g chtui
+chtui
+```
+
+Or build from source:
 
 ```sh
 cd chtui
